@@ -7,13 +7,13 @@
 
 ```txt
 "require": {
-    "zewail/think-api": "1.0.*@beta"
+    "zewail/think-api": "1.1.*@beta"
 }
 ```
 
 或者你可以在命令行执行 `composer require` 命令
 
 ```txt
-composer require zewail/think-api:1.0.x@beta
+composer require zewail/think-api:1.1.x@beta
 ```
 
