@@ -71,6 +71,13 @@ return ApiResponse::paginator($users);
 ```
 #### 使用别名生成响应
 
+捕获错误响应需要接管系统的异常处理机制，将系统`config/app.php`中的 `exception_handle`配置为`Zewail\Api\Exceptions\handleException`
+
+```php
+// 异常处理handle类 留空使用 \think\exception\Handle
+'exception_handle'       => 'Zewail\Api\Exceptions\handleException',
+```
+
 返回一个错误响应
 
 ```php
